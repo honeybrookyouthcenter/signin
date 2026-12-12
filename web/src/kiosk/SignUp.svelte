@@ -39,7 +39,9 @@
 
   const MONTHS = ['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October', 'November', 'December'];
   const thisYear = new Date().getFullYear();
-  const YEARS = Array.from({ length: 22 }, (_, index) => thisYear - 4 - index);
+  // Newest first, so kids find their year near the top. It goes back 100 years
+  // because staff and volunteers sign up here too, for insurance.
+  const YEARS = Array.from({ length: 97 }, (_, index) => thisYear - 4 - index);
   const MINIMUM_AGE = 5;
 
   // Start with what was typed in the search box, tidied up: "sam reed" -> Sam / Reed.
