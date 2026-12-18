@@ -15,3 +15,10 @@ window.addEventListener('pageshow', () => {
 });
 
 mount(App, { target: document.getElementById('app')! });
+
+// Keep a copy of this page on the tablet, so it still opens when the office
+// computer is off (see public/sw.js). Edge only allows this on an address it
+// trusts: see "On the tablet" in the README. Elsewhere this does nothing.
+if ('serviceWorker' in navigator) {
+  void navigator.serviceWorker.register('/sw.js').catch(() => {});
+}

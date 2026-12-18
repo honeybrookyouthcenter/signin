@@ -128,7 +128,11 @@
       <div class="card">
         <h1>{kiosk.online ? 'Starting…' : "Can't reach the office computer"}</h1>
         {#if !kiosk.online}
-          <p class="sub">Please tell a staff member. This screen will start by itself once it is back.</p>
+          <p class="sub">Please tell a staff member.</p>
+          <p class="sub">
+            Staff: check that the office computer is on, someone is signed in to Windows, and the
+            "Youth Center Sign In" window is open. This screen starts by itself once it is back.
+          </p>
         {/if}
       </div>
     </div>
